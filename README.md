@@ -5,9 +5,12 @@
 This project analyzes retail sales data to uncover insights into customer behavior, product performance, and revenue trends. The goal is to support data-driven decision-making using Python, SQL, and Power BI. The final results were also documented in a presentation using Gamma for better storytelling and communication.
 
 📁 Dataset
+
 Retail transaction data including orders, products, customers, and payments
 Features: category, quantity, total sales, order status, customer location
+
 🛠️ Tools & Technologies
+
 Python (Pandas) – Data cleaning & preprocessing
 SQL (MySQL) – Data analysis & querying
 Power BI – Dashboard & visualization
@@ -46,12 +49,14 @@ Top Products
 Customer & Payment Insights
 
 🔑 Key Results
+
 Revenue decline observed in April
 Electronics category generated highest sales
 High cancellation rate (~30%)
 Repeat customers contribute major revenue
 
 ▶️ How to Run
+
 Clone this repository from GitHub
 Load dataset (.csv) in Python
 Run Jupyter Notebook
