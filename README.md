@@ -42,6 +42,7 @@ Summarized key insights and business recommendations
 Improved storytelling and data communication
 
 📊 Dashboard
+
 KPI Metrics (Revenue, Orders, AOV)
 Monthly Sales Trend
 Category Performance
